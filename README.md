@@ -1,4 +1,4 @@
-<div align="center">
+# Nayan Deep
 
 ![Nayan Deep — Developer Portfolio Banner](assets/profile-banner.svg)
 
