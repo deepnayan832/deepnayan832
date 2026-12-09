@@ -30,7 +30,7 @@ I'm a BCA student exploring artificial intelligence, useful AI tools, and softwa
 |---|---|---|---|
 | 🦅 **NightHawk** | **Wi-Fi Intelligence & 3D RF Mapping Platform:** Local-first Windows 10/11 app featuring hardware adapter telemetry, passive ARP device discovery, 2.4/5GHz spectrum overlap analysis, and 3D room/heatmap views. | [![Launch](https://img.shields.io/badge/Live_App-00f0ff?style=flat-square&logo=googlechrome&logoColor=black)](https://deepnayan832.github.io/Night-Hawk/) | [![Code](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/Night-Hawk) |
 | 🏥 **MediNexus** | **3D Connected Care & Hospital Operations Platform:** Role-aware clinical intelligence system with real-time animated ECG waveforms, interactive 3D digital twins, and liquid glass bento dashboards. | [![Launch](https://img.shields.io/badge/Live_App-10b981?style=flat-square&logo=googlechrome&logoColor=white)](https://deepnayan832.github.io/MediNexus/) | [![Code](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/MediNexus) |
-| 📊 **ChurnLab** | **Browser-Only Customer Churn Analytics:** Interactive machine learning observatory featuring 3D decision boundaries, live risk gauges, and side-by-side model comparisons. | [![Launch](https://img.shields.io/badge/Live_App-f43f5e?style=flat-square&logo=googlechrome&logoColor=white)](https://deepnayan832.github.io/customer-churn-prediction/) | [![Code](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/customer-churn-prediction) |
+| 📊 **ChurnLab** | **Browser-Only Churn Model Lab:** Trains a Logistic Regression and a CART decision tree on the IBM Telco sample entirely in the page, with a stratified 70/15/15 split, threshold tuning, fitted feature importances, and per-customer risk scoring. | [![Launch](https://img.shields.io/badge/Live_App-f43f5e?style=flat-square&logo=googlechrome&logoColor=white)](https://deepnayan832.github.io/customer-churn-prediction/) | [![Code](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/customer-churn-prediction) |
 | 🚀 **ResearchLoop AI** | **Evidence-First Autonomous Research Loop:** Cyberpunk AI research console with animated self-correcting loop graph canvas and multi-agent deliberation workflows. | [![Launch](https://img.shields.io/badge/Live_App-a855f7?style=flat-square&logo=googlechrome&logoColor=white)](https://deepnayan832.github.io/researchloop-ai/) | [![Code](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/researchloop-ai) |
 | 📈 **Stock Predictor** | **Machine Learning Stock Price Forecasting:** Financial terminal comparing Linear Regression and Random Forest models with 3D volatility waves and live candlestick charts. | [![Launch](https://img.shields.io/badge/Live_App-10b981?style=flat-square&logo=streamlit&logoColor=white)](https://stock-price-predictor-jkqbqgjjy8emsxw4vkhtta.streamlit.app/) | [![Code](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/stock-price-predictor) |
 
@@ -74,27 +74,13 @@ I'm a BCA student exploring artificial intelligence, useful AI tools, and softwa
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepnayan832&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
 </div>
 
-## 🏆 GitHub Achievements
-
-[View my GitHub Profile and Achievements →](https://github.com/deepnayan832)
-
-## 🔝 Top Contributed Repositories
-
-[Explore my GitHub Repositories →](https://github.com/deepnayan832?tab=repositories)
-
-## 💬 A Little Developer Inspiration
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
-</div>
-
 ## ☕ Support My Journey
 
 If you find my work useful and would like to support my learning journey, you can find me here:
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/nayandeep832)
 [![Ko-fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/nayandeep832)
-[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/@NayanDeep756)
+[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/NayanDeep756)
 
 ---
 
