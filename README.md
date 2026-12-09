@@ -1,100 +1,128 @@
-<div align="center">
+# Nayan Deep
 
-# Hi, I'm Nayan Deep 👋
+**BCA Student · AI & Technology Explorer · Full-Stack Developer**
 
-### BCA Student · AI & Technology Explorer
+I'm a Bachelor of Computer Applications (BCA) student exploring artificial intelligence, full-stack web development, and practical software engineering. I build end-to-end projects — from local network intelligence and healthcare platforms to browser-based machine learning labs — and document the full lifecycle from architecture to deployment.
 
-I'm a BCA student exploring artificial intelligence, useful AI tools, and software development. I'm focused on learning step by step, building practical skills, and collaborating on projects where I can contribute and grow.
+<p align="center">
+  <a href="https://linkedin.com/in/nayandeep832" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:nayandeep832@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/deepnayan832?tab=repositories" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Portfolio" />
+  </a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nayandeep832)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nayandeep832@gmail.com)
-[![Live Stock Predictor](https://img.shields.io/badge/Live_Stock_Predictor-Launch_App-16A34A?style=for-the-badge&logo=streamlit&logoColor=white)](https://stock-price-predictor-jkqbqgjjy8emsxw4vkhtta.streamlit.app/)
-
-![Profile Views](https://komarev.com/ghpvc/?username=deepnayan832&style=flat-square&color=6C63FF)
-
-</div>
+<p align="center">
+  <a href="https://deepnayan832.github.io/Night-Hawk/" target="_blank">
+    <img src="https://img.shields.io/badge/NightHawk-WiFi_Intelligence-00f0ff?style=for-the-badge&logo=googlechrome&logoColor=black" alt="NightHawk Live" />
+  </a>
+  <a href="https://deepnayan832.github.io/MediNexus/" target="_blank">
+    <img src="https://img.shields.io/badge/MediNexus-Hospital_Platform-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MediNexus Live" />
+  </a>
+  <a href="https://deepnayan832.github.io/customer-churn-prediction/" target="_blank">
+    <img src="https://img.shields.io/badge/ChurnLab-Churn_Analytics-f43f5e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ChurnLab Live" />
+  </a>
+  <a href="https://stock-price-predictor-jkqbqgjjy8emsxw4vkhtta.streamlit.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Stock_Predictor-Streamlit_App-10b981?style=for-the-badge&logo=streamlit&logoColor=white" alt="Stock Predictor Live" />
+  </a>
+</p>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Studying **Bachelor of Computer Applications (BCA)**.
-- 🤖 Exploring **AI tools, artificial intelligence, and their practical applications**.
-- 🌱 Learning programming, web technologies, databases, and Git/GitHub workflows.
-- 🤝 Interested in collaborating on beginner-friendly AI and technology projects.
-- 🎯 Working toward building useful projects and improving consistently through hands-on practice.
+- **Education:** Bachelor of Computer Applications (BCA)
+- **Focus:** Artificial intelligence, full-stack web development, databases, Git/GitHub workflows
+- **Interests:** Practical AI applications, network intelligence, healthcare informatics, machine learning observability
+- **Goal:** Build useful, secure, and maintainable projects while growing as a software engineer
+- **Collaboration:** Open to beginner-friendly AI and technology projects
 
-## 🚀 Featured Web Applications & Projects
+---
 
-| Project | Description | Live Showcase | Source Code |
-|---|---|---|---|
-| 🦅 **NightHawk** | **Wi-Fi Intelligence & 3D RF Mapping Platform:** Local-first Windows 10/11 app featuring hardware adapter telemetry, passive ARP device discovery, 2.4/5GHz spectrum overlap analysis, and 3D room/heatmap views. | [![Launch](https://img.shields.io/badge/Live_App-00f0ff?style=flat-square&logo=googlechrome&logoColor=black)](https://deepnayan832.github.io/Night-Hawk/) | [![Code](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/Night-Hawk) |
-| 🏥 **MediNexus** | **3D Connected Care & Hospital Operations Platform:** Role-aware clinical intelligence system with real-time animated ECG waveforms, interactive 3D digital twins, and liquid glass bento dashboards. | [![Launch](https://img.shields.io/badge/Live_App-10b981?style=flat-square&logo=googlechrome&logoColor=white)](https://deepnayan832.github.io/MediNexus/) | [![Code](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/MediNexus) |
-| 📊 **ChurnLab** | **Browser-Only Customer Churn Analytics:** Interactive machine learning observatory featuring 3D decision boundaries, live risk gauges, and side-by-side model comparisons. | [![Launch](https://img.shields.io/badge/Live_App-f43f5e?style=flat-square&logo=googlechrome&logoColor=white)](https://deepnayan832.github.io/customer-churn-prediction/) | [![Code](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/customer-churn-prediction) |
-| 🚀 **ResearchLoop AI** | **Evidence-First Autonomous Research Loop:** Cyberpunk AI research console with animated self-correcting loop graph canvas and multi-agent deliberation workflows. | [![Launch](https://img.shields.io/badge/Live_App-a855f7?style=flat-square&logo=googlechrome&logoColor=white)](https://deepnayan832.github.io/researchloop-ai/) | [![Code](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/researchloop-ai) |
-| 📈 **Stock Predictor** | **Machine Learning Stock Price Forecasting:** Financial terminal comparing Linear Regression and Random Forest models with 3D volatility waves and live candlestick charts. | [![Launch](https://img.shields.io/badge/Live_App-10b981?style=flat-square&logo=streamlit&logoColor=white)](https://stock-price-predictor-jkqbqgjjy8emsxw4vkhtta.streamlit.app/) | [![Code](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/stock-price-predictor) |
+## Featured Projects
 
-## 🧰 Skills & Tools
+| Project | Description | Stack | Live | Source |
+|---|---|---|---|---|
+| **NightHawk** | Local-first Windows Wi-Fi intelligence platform for RF surveying, floor-plan coverage mapping, and 3D indoor signal visualization. | Python, FastAPI, Three.js, SQLite | [Live Site](https://deepnayan832.github.io/Night-Hawk/) | [Repository](https://github.com/deepnayan832/Night-Hawk) |
+| **MediNexus** | Role-aware hospital management platform with Admin/Doctor/Staff/Patient workspaces, patient & appointment workflows, beds, emergency triage, pharmacy, billing, and health tracking. | TypeScript, React, Vite, Node.js, SQLite | [Live Site](https://deepnayan832.github.io/MediNexus/) | [Repository](https://github.com/deepnayan832/MediNexus) |
+| **ChurnLab** | Browser-only customer churn analytics lab comparing Logistic Regression and Decision Tree models on a telecom sample, with held-out validation and customer-level predictions. | TypeScript, Vite, Three.js | [Live Site](https://deepnayan832.github.io/customer-churn-prediction/) | [Repository](https://github.com/deepnayan832/customer-churn-prediction) |
+| **ResearchLoop AI** | Autonomous evidence-driven research platform with a self-correcting loop: plan, research, verify, critique, and finalize findings with source citations. | TypeScript, Node.js, SQLite | [Live Site](https://deepnayan832.github.io/researchloop-ai/) | [Repository](https://github.com/deepnayan832/researchloop-ai) |
+| **Stock Price Predictor** | Educational stock forecasting app comparing Linear Regression vs Random Forest on historical data with walk-forward evaluation and next-session prediction. | Python, Streamlit, scikit-learn, yfinance | [Live App](https://stock-price-predictor-jkqbqgjjy8emsxw4vkhtta.streamlit.app/) | [Repository](https://github.com/deepnayan832/stock-price-predictor) |
 
-*These badges represent technologies I'm learning, exploring, or have worked with—not a claim of expert-level proficiency.*
+---
+
+## Skills & Tools
+
+_These represent technologies I am learning, exploring, or have worked with — not a claim of expert-level proficiency._
 
 ### Programming & Web
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+</p>
 
-### Databases
+### Databases & DevOps
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
+</p>
 
-### Developer & Creative Tools
+### Version Control & Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
+  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
+  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" />
+</p>
 
-## 📊 GitHub Overview
+---
 
-<div align="center">
-  <img height="170" src="https://streak-stats.demolab.com/?user=deepnayan832&theme=tokyonight&hide_border=true" alt="Nayan's GitHub streak" />
-</div>
+## GitHub Overview
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepnayan832&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used languages" />
-</div>
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=deepnayan832&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepnayan832&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</p>
 
-## 🏆 GitHub Achievements
+<p align="center">
+  <img height="160" src="https://streak-stats.demolab.com/?user=deepnayan832&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
-[View my GitHub Profile and Achievements →](https://github.com/deepnayan832)
+> _GitHub statistics are generated dynamically and reflect the public profile at the time of viewing._
 
-## 🔝 Top Contributed Repositories
+---
 
-[Explore my GitHub Repositories →](https://github.com/deepnayan832?tab=repositories)
+## Contact
 
-## 💬 A Little Developer Inspiration
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random developer quote" />
-</div>
-
-## ☕ Support My Journey
-
-If you find my work useful and would like to support my learning journey, you can find me here:
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/nayandeep832)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/nayandeep832)
-[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/@NayanDeep756)
+<p align="left">
+  <a href="https://linkedin.com/in/nayandeep832" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-nayandeep832-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:nayandeep832@gmail.com">
+    <img src="https://img.shields.io/badge/Email-nayandeep832@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/deepnayan832" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-deepnayan832-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
 
 ---
 
