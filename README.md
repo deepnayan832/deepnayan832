@@ -2,7 +2,7 @@
 
 # Hi, I'm Nayan Deep 👋
 
-### BCA Student · AI & Technology Explorer
+## BCA Student · AI & Technology Explorer
 
 I'm a BCA student exploring artificial intelligence, useful AI tools, and software development. I'm focused on learning step by step, building practical skills, and collaborating on projects where I can contribute and grow.
 
