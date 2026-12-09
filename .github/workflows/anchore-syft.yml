@@ -1,20 +1,9 @@
-# This workflow uses actions that are not certified by GitHub.
-# They are provided by a third-party and are governed by
-# separate terms of service, privacy policy, and support
-# documentation.
-
-# This workflow checks out code, performs a source scan with Anchore's Syft
-# tool, and uploads the results to the GitHub Dependency submission API.
-
-# For more information on the Anchore sbom-action usage
-# and parameters, see https://github.com/anchore/sbom-action. For more
-# information about the Anchore SBOM tool, Syft, see
-# https://github.com/anchore/syft
 name: Anchore Syft SBOM scan
 
 on:
   push:
     branches: [ "main" ]
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -22,14 +11,16 @@ permissions:
 jobs:
   Anchore-Build-Scan:
     permissions:
-      contents: write # required to upload to the Dependency submission API
+      contents: write
     runs-on: ubuntu-latest
     steps:
-    - name: Checkout the code
-      uses: actions/checkout@v4
-    - name: Scan the source and upload dependency results
-      uses: anchore/sbom-action@bb716408e75840bbb01e839347cd213767269d4a
-      with:
-        path: "."
-        artifact-name: image.spdx.json
-        dependency-snapshot: true
+      - name: Checkout the code
+        uses: actions/checkout@v4
+
+      - name: Scan the source and upload dependency results
+        uses: anchore/sbom-action@bb716408e75840bbb01e839347cd213767269d4a
+        with:
+          path: "."
+          output-file: "sbom.spdx.json"
+          upload-artifact: false
+          dependency-snapshot: true

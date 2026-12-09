@@ -1,131 +1,106 @@
 # Nayan Deep
 
-**BCA Student · AI & Technology Explorer · Full-Stack Developer**
+![Nayan Deep — Developer Portfolio Banner](assets/profile-banner.svg)
 
-I'm a Bachelor of Computer Applications (BCA) student exploring artificial intelligence, full-stack web development, and practical software engineering. I build end-to-end projects — from local network intelligence and healthcare platforms to browser-based machine learning labs — and document the full lifecycle from architecture to deployment.
+# Hi, I'm Nayan Deep
 
-<p align="center">
-  <a href="https://linkedin.com/in/nayandeep832" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:nayandeep832@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/deepnayan832?tab=repositories" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Portfolio" />
-  </a>
-</p>
+**BCA Student · Full-Stack Web Developer · Applied ML & Security Explorer**
 
-<p align="center">
-  <a href="https://deepnayan832.github.io/Night-Hawk/" target="_blank">
-    <img src="https://img.shields.io/badge/NightHawk-WiFi_Intelligence-00f0ff?style=for-the-badge&logo=googlechrome&logoColor=black" alt="NightHawk Live" />
-  </a>
-  <a href="https://deepnayan832.github.io/MediNexus/" target="_blank">
-    <img src="https://img.shields.io/badge/MediNexus-Hospital_Platform-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MediNexus Live" />
-  </a>
-  <a href="https://deepnayan832.github.io/customer-churn-prediction/" target="_blank">
-    <img src="https://img.shields.io/badge/ChurnLab-Churn_Analytics-f43f5e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ChurnLab Live" />
-  </a>
-  <a href="https://stock-price-predictor-jkqbqgjjy8emsxw4vkhtta.streamlit.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Stock_Predictor-Streamlit_App-10b981?style=for-the-badge&logo=streamlit&logoColor=white" alt="Stock Predictor Live" />
-  </a>
-</p>
+Building clean, testable web applications, local-first diagnostic tools, and browser-side ML interfaces with an emphasis on verification, responsive UX, and secure software engineering practices.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nayandeep832-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nayandeep832)
+[![Email](https://img.shields.io/badge/Email-nayandeep832%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nayandeep832@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-deepnayan832-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deepnayan832?tab=repositories)
+
+![Profile Views](https://komarev.com/ghpvc/?username=deepnayan832&style=flat-square&color=10B981)
+
+</div>
 
 ---
 
 ## About Me
 
-- **Education:** Bachelor of Computer Applications (BCA)
-- **Focus:** Artificial intelligence, full-stack web development, databases, Git/GitHub workflows
-- **Interests:** Practical AI applications, network intelligence, healthcare informatics, machine learning observability
-- **Goal:** Build useful, secure, and maintainable projects while growing as a software engineer
-- **Collaboration:** Open to beginner-friendly AI and technology projects
+- **Education:** Bachelor of Computer Applications (BCA) student based in **Gurugram, India**.
+- **Engineering Focus:** Full-stack TypeScript & Python applications, SQLite-backed APIs, deterministic ML evaluation workflows, and defensive web security hardening.
+- **Practices I Care About:** Automated testing before shipping, honest error states without fabricated data, strict Content Security Policies, input validation, and accessible responsive design.
+- **Open To:** Software engineering, full-stack, and ML engineering internships or collaborative open-source building.
 
 ---
 
-## Featured Projects
+## Featured Engineering Projects
 
-| Project | Description | Stack | Live | Source |
-|---|---|---|---|---|
-| **NightHawk** | Local-first Windows Wi-Fi intelligence platform for RF surveying, floor-plan coverage mapping, and 3D indoor signal visualization. | Python, FastAPI, Three.js, SQLite | [Live Site](https://deepnayan832.github.io/Night-Hawk/) | [Repository](https://github.com/deepnayan832/Night-Hawk) |
-| **MediNexus** | Role-aware hospital management platform with Admin/Doctor/Staff/Patient workspaces, patient & appointment workflows, beds, emergency triage, pharmacy, billing, and health tracking. | TypeScript, React, Vite, Node.js, SQLite | [Live Site](https://deepnayan832.github.io/MediNexus/) | [Repository](https://github.com/deepnayan832/MediNexus) |
-| **ChurnLab** | Browser-only customer churn analytics lab comparing Logistic Regression and Decision Tree models on a telecom sample, with held-out validation and customer-level predictions. | TypeScript, Vite, Three.js | [Live Site](https://deepnayan832.github.io/customer-churn-prediction/) | [Repository](https://github.com/deepnayan832/customer-churn-prediction) |
-| **ResearchLoop AI** | Autonomous evidence-driven research platform with a self-correcting loop: plan, research, verify, critique, and finalize findings with source citations. | TypeScript, Node.js, SQLite | [Live Site](https://deepnayan832.github.io/researchloop-ai/) | [Repository](https://github.com/deepnayan832/researchloop-ai) |
-| **Stock Price Predictor** | Educational stock forecasting app comparing Linear Regression vs Random Forest on historical data with walk-forward evaluation and next-session prediction. | Python, Streamlit, scikit-learn, yfinance | [Live App](https://stock-price-predictor-jkqbqgjjy8emsxw4vkhtta.streamlit.app/) | [Repository](https://github.com/deepnayan832/stock-price-predictor) |
-
----
-
-## Skills & Tools
-
-_These represent technologies I am learning, exploring, or have worked with — not a claim of expert-level proficiency._
-
-### Programming & Web
-
-<p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-</p>
-
-### Databases & DevOps
-
-<p align="left">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-</p>
-
-### Version Control & Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" />
-</p>
+| Project | Summary | Core Stack | Links |
+|---|---|---|---|
+| **Night-Hawk** | Local-first Windows Wi-Fi intelligence tool featuring WLAN telemetry, passive ARP discovery, 2.4/5 GHz channel interference scoring, RF heatmap synthesis, Three.js room mapping, and SQLite survey persistence. | `Python` · `FastAPI` · `SQLite` · `Three.js` · `Vanilla JS` | [![Showcase](https://img.shields.io/badge/Showcase-0ea5e9?style=flat-square&logo=githubpages&logoColor=white)](https://deepnayan832.github.io/Night-Hawk/) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/Night-Hawk) |
+| **ResearchLoop AI** | Evidence-first multi-stage verification loop & SSE workspace for Indian listed equities (NSE/BSE), enforcing primary-source classification, `scrypt` Basic Auth, sliding-window rate limits, and a bounded critic retry gate. | `TypeScript` · `Node.js 22+` · `node:sqlite` · `SSE` · `HTML5 Canvas` | [![Showcase](https://img.shields.io/badge/Showcase-10b981?style=flat-square&logo=githubpages&logoColor=white)](https://deepnayan832.github.io/researchloop-ai/) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/researchloop-ai) |
+| **MediNexus** | Role-aware hospital operations platform with JWT/cookie RBAC (`Admin`, `Doctor`, `Nurse`, `Staff`, `Patient`), real-time SQLite patient/bed/inventory/billing transactions, CSV exports, and Three.js hero visuals. | `React` · `TypeScript` · `Express` · `SQLite` · `Three.js` · `Vite` | [![Pages](https://img.shields.io/badge/Pages-14b8a6?style=flat-square&logo=githubpages&logoColor=white)](https://deepnayan832.github.io/MediNexus/) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/MediNexus) |
+| **Customer Churn Prediction** | 100% browser-only ML analytics lab training L2 Logistic Regression and Gini CART Decision Trees on CSV customer records (with stratified 70/15/15 splits, threshold exploration, and Canvas 3D visuals). | `TypeScript` · `Vite` · `Vitest` · `HTML5 Canvas` | [![Pages](https://img.shields.io/badge/Pages-3b82f6?style=flat-square&logo=githubpages&logoColor=white)](https://deepnayan832.github.io/customer-churn-prediction/) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/customer-churn-prediction) |
+| **Stock Price Predictor** | Educational forecasting app fetching completed daily closes via `yfinance` and benchmarking Linear Regression vs. Random Forest across three expanding chronological windows with CSV walk-forward export. | `Python` · `Streamlit` · `scikit-learn` · `Plotly` · `pandas` | [![Live App](https://img.shields.io/badge/Live_App-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)](https://stock-price-predictor-jkqbqgjjy8emsxw4vkhtta.streamlit.app/) [![Repo](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github)](https://github.com/deepnayan832/stock-price-predictor) |
 
 ---
 
-## GitHub Overview
+## Technical Toolkit
 
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=deepnayan832&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepnayan832&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
+*Technologies practiced across coursework and public repositories on this profile:*
 
-<p align="center">
-  <img height="160" src="https://streak-stats.demolab.com/?user=deepnayan832&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+### Languages & Web
 
-> _GitHub statistics are generated dynamically and reflect the public profile at the time of viewing._
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### Frameworks, Data & ML
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
+
+### Databases, Tooling & Deployment
+
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ---
 
-## Contact
+## GitHub Activity
 
-<p align="left">
-  <a href="https://linkedin.com/in/nayandeep832" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-nayandeep832-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:nayandeep832@gmail.com">
-    <img src="https://img.shields.io/badge/Email-nayandeep832@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/deepnayan832" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-deepnayan832-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=deepnayan832&show_icons=true&theme=tokyonight&hide_border=true" alt="Nayan Deep GitHub statistics" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=deepnayan832&theme=tokyonight&hide_border=true" alt="Nayan Deep GitHub contribution streak" />
+</div>
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepnayan832&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most used programming languages" />
+</div>
+
+---
+
+## Connect & Support
+
+- **LinkedIn:** [linkedin.com/in/nayandeep832](https://linkedin.com/in/nayandeep832)
+- **Email:** [nayandeep832@gmail.com](mailto:nayandeep832@gmail.com)
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/nayandeep832)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/nayandeep832)
+[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/NayanDeep756)
 
 ---
 
 <div align="center">
-  <i>Learning continuously. Building patiently. Improving one project at a time.</i>
+  <sub>Learning continuously. Shipping cleanly. Improving every codebase one commit at a time.</sub>
 </div>
