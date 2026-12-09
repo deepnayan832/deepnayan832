@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Nayan Deep — BCA Student &amp; Full-Stack / ML Builder banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="55%" stop-color="#0d1b2e"/>
+      <stop offset="100%" stop-color="#081523"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="84%" cy="76%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glow1)"/>
+  <rect width="1200" height="260" rx="18" fill="url(#glow2)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="17" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+
+  <g stroke="#334155" stroke-opacity="0.28" stroke-width="1">
+    <line x1="60" y1="0" x2="60" y2="260"/>
+    <line x1="220" y1="0" x2="220" y2="260"/>
+    <line x1="980" y1="0" x2="980" y2="260"/>
+    <line x1="1140" y1="0" x2="1140" y2="260"/>
+    <line x1="0" y1="52" x2="1200" y2="52"/>
+    <line x1="0" y1="208" x2="1200" y2="208"/>
+  </g>
+
+  <g opacity="0.72" fill="none" stroke="url(#accent)" stroke-width="1.5">
+    <circle cx="1010" cy="112" r="56" stroke-opacity="0.32"/>
+    <circle cx="1010" cy="112" r="32" stroke-opacity="0.5"/>
+    <line x1="954" y1="112" x2="1066" y2="112" stroke-opacity="0.3"/>
+    <line x1="1010" y1="56" x2="1010" y2="168" stroke-opacity="0.3"/>
+  </g>
+  <circle cx="1010" cy="112" r="6" fill="#34d399"/>
+  <circle cx="1050" cy="78" r="4.5" fill="#38bdf8"/>
+  <circle cx="968" cy="138" r="4.5" fill="#a78bfa"/>
+
+  <text x="80" y="96" fill="#34d399" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3">
+    DEEPNAYAN832 · GURUGRAM, INDIA
+  </text>
+  <text x="80" y="148" fill="#f8fafc" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1">
+    Nayan Deep
+  </text>
+  <text x="80" y="186" fill="#cbd5e1" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="19" font-weight="500">
+    BCA Student · Full-Stack Web Apps, Applied ML &amp; Security-First Engineering
+  </text>
+  <rect x="80" y="204" width="128" height="3.5" rx="2" fill="url(#accent)"/>
+</svg>
