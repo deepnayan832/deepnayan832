@@ -49,7 +49,7 @@ I'm a Bachelor of Computer Applications (BCA) student exploring artificial intel
 |---|---|---|---|---|
 | **NightHawk** | Local-first Windows Wi-Fi intelligence platform for RF surveying, floor-plan coverage mapping, and 3D indoor signal visualization. | Python, FastAPI, Three.js, SQLite | [Live Site](https://deepnayan832.github.io/Night-Hawk/) | [Repository](https://github.com/deepnayan832/Night-Hawk) |
 | **MediNexus** | Role-aware hospital management platform with Admin/Doctor/Staff/Patient workspaces, patient & appointment workflows, beds, emergency triage, pharmacy, billing, and health tracking. | TypeScript, React, Vite, Node.js, SQLite | [Live Site](https://deepnayan832.github.io/MediNexus/) | [Repository](https://github.com/deepnayan832/MediNexus) |
-| **ChurnLab** | Browser-only customer churn analytics lab comparing Logistic Regression and Decision Tree models on a telecom sample, with held-out validation and customer-level predictions. | TypeScript, Vite, Three.js | [Live Site](https://deepnayan832.github.io/customer-churn-prediction/) | [Repository](https://github.com/deepnayan832/customer-churn-prediction) |
+| **ChurnLab** | Browser-only customer churn analytics lab comparing Logistic Regression and Decision Tree models on a telecom sample, with held-out validation, contract-cohort exploration, and customer-level predictions. | TypeScript, Vite, Canvas 2D | [Live Site](https://deepnayan832.github.io/customer-churn-prediction/) | [Repository](https://github.com/deepnayan832/customer-churn-prediction) |
 | **ResearchLoop AI** | Autonomous evidence-driven research platform with a self-correcting loop: plan, research, verify, critique, and finalize findings with source citations. | TypeScript, Node.js, SQLite | [Live Site](https://deepnayan832.github.io/researchloop-ai/) | [Repository](https://github.com/deepnayan832/researchloop-ai) |
 | **Stock Price Predictor** | Educational stock forecasting app comparing Linear Regression vs Random Forest on historical data with walk-forward evaluation and next-session prediction. | Python, Streamlit, scikit-learn, yfinance | [Live App](https://stock-price-predictor-jkqbqgjjy8emsxw4vkhtta.streamlit.app/) | [Repository](https://github.com/deepnayan832/stock-price-predictor) |
 
@@ -62,35 +62,35 @@ _These represent technologies I am learning, exploring, or have worked with — 
 ### Programming & Web
 
 <p align="left">
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </p>
 
 ### Databases & DevOps
 
 <p align="left">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Database" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
 </p>
 
 ### Version Control & Tools
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" />
-  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" />
+  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
+  <img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown" />
 </p>
 
 ---
@@ -114,13 +114,13 @@ _These represent technologies I am learning, exploring, or have worked with — 
 
 <p align="left">
   <a href="https://linkedin.com/in/nayandeep832" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-nayandeep832-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-nayandeep832-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
   </a>
   <a href="mailto:nayandeep832@gmail.com">
-    <img src="https://img.shields.io/badge/Email-nayandeep832@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-nayandeep832@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email nayandeep832@gmail.com" />
   </a>
   <a href="https://github.com/deepnayan832" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-deepnayan832-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-deepnayan832-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
   </a>
 </p>
 
