@@ -2,7 +2,7 @@
 
 # Nayan Deep
 
-**BCA Student · Full-Stack & Applied AI Engineer**
+## BCA Student · Full-Stack Development & Applied AI
 
 Building practical, end-to-end software systems across **TypeScript**, **Python**, **React**, **FastAPI**, **Node.js**, and **SQLite** — with an emphasis on verifiable tests, secure defaults, and clear engineering documentation.
 
@@ -21,12 +21,12 @@ Building practical, end-to-end software systems across **TypeScript**, **Python*
 
 ## Featured Projects
 
-| Project | Overview | Verified Stack | Live | Source |
+| Project | Overview | Verified Stack | Preview or app | Source |
 |---|---|---|---|---|
 | **[MediNexus](https://github.com/deepnayan832/MediNexus)** | Role-based hospital operations platform (Admin, Doctor, Staff, Patient) covering appointments, beds, triage, pharmacy, lab orders, billing, and health tracking. | TypeScript, React 19, Vite, Node.js, SQLite, Three.js | [Live Preview](https://deepnayan832.github.io/MediNexus/) | [Repo](https://github.com/deepnayan832/MediNexus) |
-| **[ResearchLoop AI](https://github.com/deepnayan832/researchloop-ai)** | Evidence-first multi-stage verification loop for Indian listed equity research (NSE/BSE) with deterministic evaluation cases, SSE streaming, and SQLite persistence. | TypeScript, Node.js, SQLite, Docker | [Live Preview](https://deepnayan832.github.io/researchloop-ai/) | [Repo](https://github.com/deepnayan832/researchloop-ai) |
-| **[NightHawk](https://github.com/deepnayan832/Night-Hawk)** | Local-first Windows Wi-Fi surveying, floor-plan RF attenuation mapping, volumetric point-cloud import, and 3D signal visualization. | Python, FastAPI, Three.js, SQLite | [Live Preview](https://deepnayan832.github.io/Night-Hawk/) | [Repo](https://github.com/deepnayan832/Night-Hawk) |
-| **[ChurnLab](https://github.com/deepnayan832/customer-churn-prediction)** | 100% browser-only customer churn analytics lab training Logistic Regression & CART Decision Trees on local CSV data with leak-free validation splits. | TypeScript, Vite, Vitest | [Live App](https://deepnayan832.github.io/customer-churn-prediction/) | [Repo](https://github.com/deepnayan832/customer-churn-prediction) |
+| **[ResearchLoop AI](https://github.com/deepnayan832/researchloop-ai)** | Evidence-first multi-stage verification loop for Indian listed equity research (NSE/BSE) with deterministic evaluation cases, SSE streaming, and SQLite persistence. | TypeScript, Node.js, SQLite, Docker | [Static preview](https://deepnayan832.github.io/researchloop-ai/) | [Repo](https://github.com/deepnayan832/researchloop-ai) |
+| **[NightHawk](https://github.com/deepnayan832/Night-Hawk)** | Local-first Windows Wi-Fi surveying, floor-plan RF attenuation mapping, volumetric point-cloud import, and 3D signal visualization. | Python, FastAPI, Three.js, SQLite | [Project site](https://deepnayan832.github.io/Night-Hawk/) | [Repo](https://github.com/deepnayan832/Night-Hawk) |
+| **[ChurnLab](https://github.com/deepnayan832/customer-churn-prediction)** | Browser-based churn analytics lab with logistic regression, CART decision trees, held-out validation and contract cohorts. | TypeScript, Vite, Vitest, Canvas 2D | [Live App](https://deepnayan832.github.io/customer-churn-prediction/) | [Repo](https://github.com/deepnayan832/customer-churn-prediction) |
 | **[Stock Price Predictor](https://github.com/deepnayan832/stock-price-predictor)** | Educational stock forecasting dashboard comparing Linear Regression, Random Forest, and a previous-close baseline using expanding chronological walk-forward validation. | Python, Streamlit, scikit-learn, Plotly, yfinance | [Live App](https://stock-price-predictor-jkqbqgjjy8emsxw4vkhtta.streamlit.app/) | [Repo](https://github.com/deepnayan832/stock-price-predictor) |
 
 ## Technical Stack
