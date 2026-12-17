@@ -1,6 +1,6 @@
 # Nayan Deep
 
-**BCA Student · AI & Technology Explorer · Full-Stack Developer**
+## BCA Student · AI & Technology Explorer · Full-Stack Developer
 
 I'm a Bachelor of Computer Applications (BCA) student exploring artificial intelligence, full-stack web development, and practical software engineering. I build end-to-end projects — from local network intelligence and healthcare platforms to browser-based machine learning labs — and document the full lifecycle from architecture to deployment.
 
