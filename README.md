@@ -4,6 +4,8 @@
 
 I'm a Bachelor of Computer Applications student in Gurugram, India. I build web applications, local-first diagnostic tools, and applied machine learning projects. I’m interested in internships in software engineering, full-stack development, and applied ML.
 
+The [standalone portfolio site](site/index.html) presents the selected project work as a cinematic, responsive engineering showcase.
+
 [LinkedIn](https://www.linkedin.com/in/nayandeep832) · [GitHub repositories](https://github.com/deepnayan832?tab=repositories) · [Email](mailto:nayandeep832@gmail.com)
 
 ## Selected projects
