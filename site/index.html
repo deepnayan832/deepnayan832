@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070a12" />
+    <meta name="description" content="Nayan Deep — full-stack, applied ML, and 3D web projects." />
+    <title>Nayan Deep — Engineering Portfolio</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <canvas id="network-canvas" aria-hidden="true"></canvas>
+    <div class="cursor-ring" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Nayan Deep home">
+        <span class="brand-glyph">ND</span>
+        <span>Nayan Deep</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="topbar-action" href="mailto:nayandeep832@gmail.com">Start a conversation</a>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Full-stack &amp; applied ML</p>
+          <h1 id="hero-title">Build useful systems.<br /><em>Make them feel real.</em></h1>
+          <p class="hero-lede">I design and build responsive web applications, local-first tools, and machine-learning experiences that turn complex workflows into clear interfaces.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
+            <a class="button button-secondary" href="https://github.com/deepnayan832" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-orbit" aria-label="Project technology constellation">
+          <div class="orbit-core">
+            <span>ND</span>
+            <small>ENGINEERING<br />SYSTEMS</small>
+          </div>
+          <div class="orbit-label orbit-one">TYPESCRIPT</div>
+          <div class="orbit-label orbit-two">PYTHON</div>
+          <div class="orbit-label orbit-three">THREE.JS</div>
+          <div class="orbit-label orbit-four">DATAVIZ</div>
+        </div>
+      </section>
+
+      <section class="work" id="work" aria-labelledby="work-title">
+        <header class="section-heading">
+          <p class="eyebrow">Selected work · 2026</p>
+          <h2 id="work-title">Five projects, five distinct systems.</h2>
+        </header>
+
+        <div class="project-grid">
+          <article class="project-card project-featured project-med">
+            <div class="project-meta"><span>Healthcare platform</span><span>01</span></div>
+            <div class="project-art med-art" aria-hidden="true"><div class="helix helix-one"></div><div class="helix helix-two"></div></div>
+            <div class="project-copy">
+              <h3>MediNexus</h3>
+              <p>Role-based hospital operations with appointments, beds, reports, and clinical dashboards.</p>
+              <div class="project-links">
+                <a href="https://deepnayan832.github.io/MediNexus/" target="_blank" rel="noreferrer">Open live preview</a>
+                <a href="https://github.com/deepnayan832/MediNexus" target="_blank" rel="noreferrer">Repository</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-research">
+            <div class="project-meta"><span>AI research workspace</span><span>02</span></div>
+            <div class="project-art research-art" aria-hidden="true">
+              <span class="node n1"></span><span class="node n2"></span><span class="node n3"></span><span class="node n4"></span>
+              <span class="link l1"></span><span class="link l2"></span><span class="link l3"></span>
+            </div>
+            <div class="project-copy">
+              <h3>ResearchLoop AI</h3>
+              <p>Evidence-first Indian equity research with staged critique, citations, and source gaps.</p>
+              <div class="project-links">
+                <a href="https://deepnayan832.github.io/researchloop-ai/" target="_blank" rel="noreferrer">Open live preview</a>
+                <a href="https://github.com/deepnayan832/researchloop-ai" target="_blank" rel="noreferrer">Repository</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-night">
+            <div class="project-meta"><span>RF visualization</span><span>03</span></div>
+            <div class="project-art radar-art" aria-hidden="true"><span class="radar-ring r1"></span><span class="radar-ring r2"></span><span class="radar-sweep"></span></div>
+            <div class="project-copy">
+              <h3>Night-Hawk</h3>
+              <p>Windows Wi-Fi surveying, floor-plan coverage, and 3D signal visualization.</p>
+              <div class="project-links">
+                <a href="https://deepnayan832.github.io/Night-Hawk/" target="_blank" rel="noreferrer">Open project site</a>
+                <a href="https://github.com/deepnayan832/Night-Hawk" target="_blank" rel="noreferrer">Repository</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-stock">
+            <div class="project-meta"><span>Forecasting lab</span><span>04</span></div>
+            <div class="project-art market-art" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="project-copy">
+              <h3>Stock Price Predictor</h3>
+              <p>Chronological model comparison for educational forecasts with explicit limitations.</p>
+              <div class="project-links">
+                <a href="https://stock-price-predictor-jkqbqgjjy8emsxw4vkhtta.streamlit.app/" target="_blank" rel="noreferrer">Open Streamlit app</a>
+                <a href="https://github.com/deepnayan832/stock-price-predictor" target="_blank" rel="noreferrer">Repository</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card project-churn">
+            <div class="project-meta"><span>In-browser ML</span><span>05</span></div>
+            <div class="project-art cluster-art" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            <div class="project-copy">
+              <h3>Customer Churn Lab</h3>
+              <p>Browser-only model comparison, held-out metrics, and interactive churn cohorts.</p>
+              <div class="project-links">
+                <a href="https://deepnayan832.github.io/customer-churn-prediction/" target="_blank" rel="noreferrer">Open live preview</a>
+                <a href="https://github.com/deepnayan832/customer-churn-prediction" target="_blank" rel="noreferrer">Repository</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <div>
+          <p class="eyebrow">Profile</p>
+          <h2 id="about-title">Curiosity, rigor, and a bias toward working software.</h2>
+        </div>
+        <div class="about-copy">
+          <p>I am a Bachelor of Computer Applications student in Gurugram, India, building web applications, local-first diagnostic tools, and applied machine-learning projects.</p>
+          <div class="skill-list" aria-label="Core technologies">
+            <span>TypeScript</span><span>Python</span><span>React</span><span>Node.js</span><span>FastAPI</span><span>Three.js</span><span>SQLite</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <p>Available for software engineering internships and collaborative projects.</p>
+      <a class="footer-mail" href="mailto:nayandeep832@gmail.com">nayandeep832@gmail.com <span aria-hidden="true">↗</span></a>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/nayandeep832" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://github.com/deepnayan832" target="_blank" rel="noreferrer">GitHub</a>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
